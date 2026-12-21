@@ -4,7 +4,7 @@
     "mena": "CZK",
     "typ": "zpatecni",
     "zalozeno": "2026-08-17",
-    "posledni_beh": "2026-12-20T19:46:29+00:00",
+    "posledni_beh": "2026-12-21T12:34:09+00:00",
     "pravidlo_alertu": "cena <= baseline * 0.88  NEBO  cena <= tvrdy_prah",
     "poznamka": "baseline = nejnizsi cena videna za poslednich 90 dni"
   },
@@ -17,12 +17,12 @@
         {
           "kod": "HKT",
           "mesto": "Phuket",
-          "cena": 12276,
+          "cena": 12267,
           "odlet": "2027-03-15",
           "navrat": "2027-03-31",
           "prestupy": 1,
           "baseline": 4709,
-          "link": "/search/PRG1503HKT31031?t=G918051477001805270700001690PRGSHJHKT18065184001806582300001365HKTSHJPRG_78f5379f1c01a9d6226ec5a322ded099_44651&search_date=20122026&expected_price_uuid=01a294b2-cf32-8030-ac59-d892052b6b94&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bxUs2i-h_n3YhhL7nm2sNw&expected_price_source=share&expected_price_currency=czk&expected_price=12276"
+          "link": "/search/PRG1503HKT31031?t=G918051477001805270700001690PRGSHJHKT18065184001806582300001365HKTSHJPRG_78f5379f1c01a9d6226ec5a322ded099_44651&search_date=20122026&expected_price_uuid=01a294b2-cf32-8030-ac59-d892052b6b94&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bxUs2i-h_n3YhhL7nm2sNw&expected_price_source=share&expected_price_currency=czk&expected_price=12267"
         },
         {
           "kod": "BKK",
@@ -77,22 +77,22 @@
         {
           "kod": "KUL",
           "mesto": "Kuala Lumpur",
-          "cena": 16927,
+          "cena": 16914,
           "odlet": "2027-01-28",
           "navrat": "2027-02-15",
           "prestupy": 1,
           "baseline": 14007,
-          "link": "/search/PRG2801KUL15021?t=D718011655001801298700001800PRGSAWKUL18026850001802778000001970KULSHJPRG_6e8e515d70c90b3a52d34503fea5bef3_61566&search_date=20122026&expected_price_uuid=01a294e3-1855-8030-ec9e-1d3f4690db9a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NAGyCH9BMcLYC_A53MEG8A&expected_price_source=share&expected_price_currency=czk&expected_price=16927"
+          "link": "/search/PRG2801KUL15021?t=D718011655001801298700001800PRGSAWKUL18026850001802778000001970KULSHJPRG_6e8e515d70c90b3a52d34503fea5bef3_61566&search_date=20122026&expected_price_uuid=01a294e3-1855-8030-ec9e-1d3f4690db9a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NAGyCH9BMcLYC_A53MEG8A&expected_price_source=share&expected_price_currency=czk&expected_price=16914"
         },
         {
-          "kod": "HND",
-          "mesto": "Tokio",
-          "cena": 17051,
-          "odlet": "2027-03-17",
-          "navrat": "2027-03-31",
-          "prestupy": 1,
-          "baseline": 15724,
-          "link": "/search/PRG1703HND31031?t=KE18053082001805406300001155PRGICNGMPHND18065235001806597900001660HNDGMPICNPRG_acf41fc5cf63c1fd3344a60d42003490_62364&search_date=13122026&expected_price_uuid=01a27169-0770-8040-254e-0e099d9dca9b&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=f_4QNQiPB37Djp4ZXP3s6w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=czk&expected_price=17051"
+          "kod": "ICN",
+          "mesto": "Soul",
+          "cena": 17325,
+          "odlet": "2027-03-05",
+          "navrat": "2027-03-21",
+          "prestupy": 2,
+          "baseline": 13940,
+          "link": "/search/PRG0503ICN21031?t=MU18042366001804333200001130PRGMXPPEKICN18056103001805728800002455ICNHANPVGLGWSTNPRG_5f91fb32b85643088401780a16deafd4_62804&search_date=19122026&expected_price_uuid=01a28e99-29c3-8030-ab8c-3ba53fd3c4f4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h72uO99nKhmLNgWi4I8bRw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=czk&expected_price=17325"
         }
       ]
     },
@@ -124,12 +124,12 @@
         {
           "kod": "LIM",
           "mesto": "Lima",
-          "cena": 28463,
+          "cena": 28442,
           "odlet": "2027-06-27",
           "navrat": "2027-07-11",
           "prestupy": 2,
           "baseline": 18861,
-          "link": "/search/PRG2706LIM11071?t=AA18140790001814155800001700PRGLHRMIALIM18153495001815490200001925LIMMIAMADPRG_916a915898558210ecd4347e988eec03_103531&search_date=20122026&expected_price_uuid=01a294fa-b899-8031-2d8e-5994e01240e4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-BpEmT_uqaxbCFRaHvum3A&expected_price_source=share&expected_price_currency=czk&expected_price=28463"
+          "link": "/search/PRG2706LIM11071?t=AA18140790001814155800001700PRGLHRMIALIM18153495001815490200001925LIMMIAMADPRG_916a915898558210ecd4347e988eec03_103531&search_date=20122026&expected_price_uuid=01a294fa-b899-8031-2d8e-5994e01240e4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-BpEmT_uqaxbCFRaHvum3A&expected_price_source=share&expected_price_currency=czk&expected_price=28442"
         }
       ]
     },
@@ -141,22 +141,22 @@
         {
           "kod": "JFK",
           "mesto": "New York",
-          "cena": 9281,
+          "cena": 9274,
           "odlet": "2027-01-15",
           "navrat": "2027-01-25",
           "prestupy": 1,
           "baseline": 7833,
-          "link": "/search/PRG1501JFK25011?t=DE18000000001800021900000725PRGFRAJFK18008943001800977400001025JFKFRAPRG_79f43ab8af36d6fda2950cbe4be1e0ad_33757&search_date=20122026&expected_price_uuid=01a29389-e60c-8031-29f9-a516db37f890&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ALDW1d7cmQnZhR3NiJP7_w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=czk&expected_price=9281"
+          "link": "/search/PRG1501JFK25011?t=DE18000000001800021900000725PRGFRAJFK18008943001800977400001025JFKFRAPRG_79f43ab8af36d6fda2950cbe4be1e0ad_33757&search_date=20122026&expected_price_uuid=01a29389-e60c-8031-29f9-a516db37f890&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ALDW1d7cmQnZhR3NiJP7_w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=czk&expected_price=9274"
         },
         {
           "kod": "EWR",
           "mesto": "Newark",
-          "cena": 11518,
+          "cena": 11510,
           "odlet": "2027-01-15",
           "navrat": "2027-01-25",
           "prestupy": 1,
           "baseline": 8070,
-          "link": "/search/PRG1501EWR25011?t=TP18000162001800051000000940PRGLISEWR18008988001800987900001125EWRLISPRG_ecad38e72dcc28a386ec1a108993fc39_41895&search_date=20122026&expected_price_uuid=01a29389-e60c-8031-29f9-a516db37f890&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y8vWuPOuKDrn8YvPEIU0OQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=czk&expected_price=11518"
+          "link": "/search/PRG1501EWR25011?t=TP18000162001800051000000940PRGLISEWR18008988001800987900001125EWRLISPRG_ecad38e72dcc28a386ec1a108993fc39_41895&search_date=20122026&expected_price_uuid=01a29389-e60c-8031-29f9-a516db37f890&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y8vWuPOuKDrn8YvPEIU0OQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=czk&expected_price=11510"
         },
         {
           "kod": "SEA",
@@ -171,12 +171,12 @@
         {
           "kod": "SFO",
           "mesto": "San Francisco",
-          "cena": 13194,
+          "cena": 13184,
           "odlet": "2027-04-26",
           "navrat": "2027-05-10",
           "prestupy": 1,
           "baseline": 11588,
-          "link": "/search/PRG2604SFO10051?t=DE18087231001808750700001000PRGFRASFO18099675001810071000001185SFOFRAPRG_ac033b38c8da8e880a98b1652661bf72_47827&search_date=20122026&expected_price_uuid=01a29286-c176-8030-6fb7-ff96bb08483d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fefDH1J7sSM2esLwcS_AVg&expected_price_source=share&expected_price_currency=czk&expected_price=13194"
+          "link": "/search/PRG2604SFO10051?t=DE18087231001808750700001000PRGFRASFO18099675001810071000001185SFOFRAPRG_ac033b38c8da8e880a98b1652661bf72_47827&search_date=20122026&expected_price_uuid=01a29286-c176-8030-6fb7-ff96bb08483d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fefDH1J7sSM2esLwcS_AVg&expected_price_source=share&expected_price_currency=czk&expected_price=13184"
         },
         {
           "kod": "YYZ",
@@ -211,12 +211,12 @@
         {
           "kod": "LAX",
           "mesto": "Los Angeles",
-          "cena": 15591,
+          "cena": 15580,
           "odlet": "2027-08-28",
           "navrat": "2027-09-11",
           "prestupy": 1,
           "baseline": 11263,
-          "link": "/search/PRG2808LAX11091?t=SK18194484001819472100000935PRGCPHLAX18206898001820779800000960LAXCPHPRG_c817d109ce96f4273a440a2a88d06b0e_56708&search_date=20122026&expected_price_uuid=01a29434-ee4d-8031-2504-837fd6a64f72&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=SwbzPj9WGApSN2ZUOqnUxg&expected_price_source=share&expected_price_currency=czk&expected_price=15591"
+          "link": "/search/PRG2808LAX11091?t=SK18194484001819472100000935PRGCPHLAX18206898001820779800000960LAXCPHPRG_c817d109ce96f4273a440a2a88d06b0e_56708&search_date=20122026&expected_price_uuid=01a29434-ee4d-8031-2504-837fd6a64f72&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=SwbzPj9WGApSN2ZUOqnUxg&expected_price_source=share&expected_price_currency=czk&expected_price=15580"
         }
       ]
     },
@@ -226,14 +226,24 @@
       "tvrdy_prah": 18000,
       "destinace": [
         {
+          "kod": "ZNZ",
+          "mesto": "Zanzibar",
+          "cena": 12479,
+          "odlet": "2027-01-09",
+          "navrat": "2027-01-23",
+          "prestupy": 1,
+          "baseline": 11751,
+          "link": "/search/PRG0901ZNZ23011?t=SM17995098001799558700000695PRGHRGZNZ18006774001800715800000760ZNZHRGPRG_064832d38f5d561af0216262ac24e292_45213&search_date=21122026&expected_price_uuid=01a297b9-6b6b-8030-67b5-a996f0a4c0b5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3C8JJayeyXT8d7tuTHEVCw&expected_price_source=share&expected_price_currency=czk&expected_price=12479"
+        },
+        {
           "kod": "MLE",
           "mesto": "Maledivy",
-          "cena": 12982,
+          "cena": 13234,
           "odlet": "2027-01-08",
           "navrat": "2027-01-20",
           "prestupy": 1,
           "baseline": 12880,
-          "link": "/search/PRG0801MLE20011?t=DE17994279001799488800000775PRGFRAMLE18004464001800479400000790MLEFRAPRG_8e7373c845dba39e83dd93ce3f19f8b0_47219&search_date=20122026&expected_price_uuid=01a293af-1478-8030-e899-c763fc01b856&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QME4Adjkr9JzjsT00oQDeQ&expected_price_source=share&expected_price_currency=czk&expected_price=12982"
+          "link": "/search/PRG0801MLE20011?t=DE17994279001799488800000775PRGFRAMLE18004464001800479400000790MLEFRAPRG_8e7373c845dba39e83dd93ce3f19f8b0_48060&search_date=21122026&expected_price_uuid=01a29869-c091-8030-e5c9-97b48ea47903&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QME4Adjkr9JzjsT00oQDeQ&expected_price_source=share&expected_price_currency=czk&expected_price=13234"
         },
         {
           "kod": "MRU",
@@ -246,26 +256,6 @@
           "link": "/search/PRG1301MRU31011?t=KQ17998506001799987700002105PRGAMSNBOMRU18014202001801520400001850MRUNBOAMSPRG_a2da4a14d1b353778a63ee8fe8a1d386_63204&search_date=16122026&expected_price_uuid=01a27eb0-67f9-8031-29d7-a5c99b103e7c&static_fare_key=TY%7CP1%7CH0%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=qyQ5Wyuoe8znu6Cr5BWERw&expected_price_source=share&expected_price_currency=czk&expected_price=17354"
         },
         {
-          "kod": "ZNZ",
-          "mesto": "Zanzibar",
-          "cena": 19032,
-          "odlet": "2027-01-26",
-          "navrat": "2027-02-10",
-          "prestupy": 2,
-          "baseline": 11751,
-          "link": "/search/PRG2601ZNZ10021?t=FZ18009549001801033200001185PRGBGYDXBZNZ18022464001802337600001640ZNZDXBBGYPRG_7d53c102ccb96b8872685b7fc2207302_69544&search_date=15122026&expected_price_uuid=01a277af-3e99-8031-2fd1-d4d73ce0a38d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ci6Pcj4wcCpyd3j9t4rc2g&expected_price_source=share&expected_price_currency=czk&expected_price=19032"
-        },
-        {
-          "kod": "CUN",
-          "mesto": "Cancún",
-          "cena": 20672,
-          "odlet": "2027-03-01",
-          "navrat": "2027-03-14",
-          "prestupy": 1,
-          "baseline": 17085,
-          "link": "/search/PRG0103CUN14031?t=DE18038880001803926700001005PRGFRACUN18050544001805145000001150CUNFRAPRG_cbe87a3034554f16aef8b9ac823916b9_75606&search_date=13122026&expected_price_uuid=01a270e2-c321-8030-e64a-aaef4b3e938a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=d0FtPGwMf8xiuXtGAeyIsw&expected_price_source=share&expected_price_currency=czk&expected_price=20672"
-        },
-        {
           "kod": "CPT",
           "mesto": "Kapské Město",
           "cena": 20682,
@@ -276,14 +266,14 @@
           "link": "/search/PRG1901CPT01021?t=DE18003783001800441900001000PRGFRACPT18015069001801565700001040CPTFRAPRG_c2218dd99fed76f62afc64d2a1929a6a_75652&search_date=17122026&expected_price_uuid=01a2832b-86d2-8030-66c3-35631cc447cd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-VeRzAJFt5cnresqPz7hQA&expected_price_source=share&expected_price_currency=czk&expected_price=20682"
         },
         {
-          "kod": "SEZ",
-          "mesto": "Seychely",
-          "cena": 24929,
-          "odlet": "2027-03-28",
-          "navrat": "2027-04-09",
-          "prestupy": 2,
-          "baseline": 11896,
-          "link": "/search/PRG2803SEZ09041?t=6E18062373001806412200002795PRGSAWISTBOMSEZ18073008001807368600001250SEZAUHSAWPRG_56c09ae5f3d26bfe654050e50cb4678e_90834&search_date=14122026&expected_price_uuid=01a273d3-391e-8030-2344-8c01d7c851eb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8X_BVQ1lUrHx6jczgC3JLw&expected_price_source=share&expected_price_currency=czk&expected_price=24929"
+          "kod": "CUN",
+          "mesto": "Cancún",
+          "cena": 21308,
+          "odlet": "2027-01-20",
+          "navrat": "2027-02-06",
+          "prestupy": 3,
+          "baseline": 17085,
+          "link": "/search/PRG2001CUN06021?t=AM18004248001800530160002116PRGBGYMXPMADMEXCUN18019488001802036700001105CUNMADPRG_648b323cdbc9865f6b867e06e58214f2_77603&search_date=16122026&expected_price_uuid=01a27ece-5f17-8030-ea34-d9ccf5db1d97&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RDLr5ZkIuc5HnOClPI0bLQ&expected_price_source=share&expected_price_currency=czk&expected_price=21308"
         },
         {
           "kod": "AKL",
@@ -294,6 +284,16 @@
           "prestupy": 3,
           "baseline": 29365,
           "link": "/search/PRG0802AKL22021?t=EY18021150001802306400002470PRGMXPAUHSYDAKL18032868001803403800002670AKLSYDAUHLHRSTNPRG_bcbb99f01d8e8e261965d60ed9fded55_106450&search_date=19122026&expected_price_uuid=01a28ffe-9b5d-8030-6e06-74e7ddc0cf54&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=K6-COXhupMXkRR0nC__gtg&expected_price_source=share&expected_price_currency=czk&expected_price=29365"
+        },
+        {
+          "kod": "SEZ",
+          "mesto": "Seychely",
+          "cena": 30045,
+          "odlet": "2026-12-22",
+          "navrat": "2027-01-03",
+          "prestupy": 2,
+          "baseline": 11896,
+          "link": "/search/PRG2212SEZ03011?t=EY17979435001798028700001240PRGTLVAUHSEZ17989620001799098500002455SEZAUHTLVPRG_e5276d4806b25c4caae4ad0922055d0d_108864&search_date=18122026&expected_price_uuid=01a28876-195c-8030-618e-8e4c62e1590b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5Q18yEOMvXrJzzReLvHfPA&expected_price_source=share&expected_price_currency=czk&expected_price=30045"
         }
       ]
     },
@@ -315,12 +315,12 @@
         {
           "kod": "TLV",
           "mesto": "Tel Aviv",
-          "cena": 4409,
+          "cena": 4406,
           "odlet": "2027-02-09",
           "navrat": "2027-02-17",
           "prestupy": 1,
           "baseline": 3880,
-          "link": "/search/PRG0902TLV17021?t=W418021651001802198400000495PRGFCOTLV18028617001802891700000560TLVVCETSFPRG_562f08d1965ecc2989aeffd8346cdf77_16037&search_date=20122026&expected_price_uuid=01a294c7-46ff-8031-26dd-44915a9d4551&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ig5_4O-gEmszbBkGpyhs7g&expected_price_source=share&expected_price_currency=czk&expected_price=4409"
+          "link": "/search/PRG0902TLV17021?t=W418021651001802198400000495PRGFCOTLV18028617001802891700000560TLVVCETSFPRG_562f08d1965ecc2989aeffd8346cdf77_16037&search_date=20122026&expected_price_uuid=01a294c7-46ff-8031-26dd-44915a9d4551&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ig5_4O-gEmszbBkGpyhs7g&expected_price_source=share&expected_price_currency=czk&expected_price=4406"
         },
         {
           "kod": "CAI",
@@ -335,12 +335,12 @@
         {
           "kod": "AMM",
           "mesto": "Ammán",
-          "cena": 5621,
+          "cena": 5617,
           "odlet": "2027-04-11",
           "navrat": "2027-04-21",
           "prestupy": 1,
-          "baseline": 6623,
-          "link": "/search/PRG1104AMM21041?t=RO18074502001807500300000775PRGOTPAMM18082815001808311800000565AMMOTPPRG_3bf2230e189787d227f06bc2b9509219_20444&search_date=20122026&expected_price_uuid=01a294ed-3c1a-8031-6ceb-5e4dbbfab5ef&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iAFLSSxDPz9LfyAXd9IWJQ&expected_price_source=share&expected_price_currency=czk&expected_price=5621"
+          "baseline": 5621,
+          "link": "/search/PRG1104AMM21041?t=RO18074502001807500300000775PRGOTPAMM18082815001808311800000565AMMOTPPRG_3bf2230e189787d227f06bc2b9509219_20444&search_date=20122026&expected_price_uuid=01a294ed-3c1a-8031-6ceb-5e4dbbfab5ef&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iAFLSSxDPz9LfyAXd9IWJQ&expected_price_source=share&expected_price_currency=czk&expected_price=5617"
         },
         {
           "kod": "DXB",
@@ -370,64 +370,64 @@
       "tvrdy_prah": 2500,
       "destinace": [
         {
-          "kod": "FCO",
-          "mesto": "Řím",
-          "cena": 1206,
-          "odlet": "2027-01-29",
-          "navrat": "2027-02-01",
-          "prestupy": 0,
-          "baseline": 1096,
-          "link": "/search/PRG2901FCO01021?t=W418012147001801221600000115PRGFCO18014856001801492500000115FCOPRG_13c2a940817d37719f243bf89e6defd8_4374&search_date=16122026&expected_price_uuid=01a27e69-319f-8030-6b33-549eb94f1e37&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=e7TTWe_sp-kpOrLdFIELFw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=czk&expected_price=1206"
-        },
-        {
-          "kod": "BCN",
-          "mesto": "Barcelona",
-          "cena": 1396,
-          "odlet": "2027-02-05",
-          "navrat": "2027-02-07",
-          "prestupy": 0,
-          "baseline": 1396,
-          "link": "/search/PRG0502BCN07021?t=VY18018612001801870200000150PRGBCN18019791001801988100000150BCNPRG_232fb67e30d1f3adbcea9023728b3576_5079&search_date=20122026&expected_price_uuid=01a2946e-d2f7-8031-6cad-291754a085f6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4E2Y9HSH_Z4ekcOcTsqiWw&expected_price_source=share&expected_price_currency=czk&expected_price=1396"
-        },
-        {
           "kod": "CPH",
           "mesto": "Kodaň",
-          "cena": 1465,
+          "cena": 1326,
           "odlet": "2027-03-05",
           "navrat": "2027-03-07",
           "prestupy": 0,
           "baseline": 1216,
-          "link": "/search/PRG0503CPH07031?t=D818042423001804247100000080PRGCPH18044079001804412700000080CPHPRG_a064e24992d71dfa53ed8b03322fcaec_5311&search_date=19122026&expected_price_uuid=01a28db1-7fc3-8040-2263-699643389d2a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1H8HheExG8dEaCPDUmpFAA&expected_price_source=share&expected_price_currency=czk&expected_price=1465"
+          "link": "/search/PRG0503CPH07031?t=D818042423001804247100000080PRGCPH18044079001804412700000080CPHPRG_a064e24992d71dfa53ed8b03322fcaec_4815&search_date=21122026&expected_price_uuid=01a29872-ff16-8031-603c-8ff226e628d0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1H8HheExG8dEaCPDUmpFAA&expected_price_source=share&expected_price_currency=czk&expected_price=1326"
+        },
+        {
+          "kod": "FCO",
+          "mesto": "Řím",
+          "cena": 1370,
+          "odlet": "2027-01-12",
+          "navrat": "2027-01-14",
+          "prestupy": 0,
+          "baseline": 1096,
+          "link": "/search/PRG1201FCO14011?t=W417997459001799752800000115PRGFCO17999091001799916000000115FCOPRG_dcbc7d286348c150f951516b610b7ac8_5002&search_date=17122026&expected_price_uuid=01a2851c-0e0f-8031-210b-e3bb7a623e55&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_Ci0VEm-k1wr64VvZnIhTA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=czk&expected_price=1370"
+        },
+        {
+          "kod": "BCN",
+          "mesto": "Barcelona",
+          "cena": 1381,
+          "odlet": "2027-02-05",
+          "navrat": "2027-02-07",
+          "prestupy": 0,
+          "baseline": 1396,
+          "link": "/search/PRG0502BCN07021?t=VY18018612001801870200000150PRGBCN18019791001801988100000150BCNPRG_232fb67e30d1f3adbcea9023728b3576_5026&search_date=20122026&expected_price_uuid=01a2954f-9e5e-8031-26c7-c55c9fac9e36&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4E2Y9HSH_Z4ekcOcTsqiWw&expected_price_source=share&expected_price_currency=czk&expected_price=1381"
         },
         {
           "kod": "DUB",
           "mesto": "Dublin",
-          "cena": 1811,
-          "odlet": "2027-01-22",
-          "navrat": "2027-01-24",
+          "cena": 1985,
+          "odlet": "2027-01-07",
+          "navrat": "2027-01-10",
           "prestupy": 1,
           "baseline": 1480,
-          "link": "/search/PRG2201DUB24011?t=FR18006546001800707100000935PRGSTNLTNDUB18007695001800781800000145DUBPRG_f31440070e1ad47372f5503ac4315e28_6562&search_date=18122026&expected_price_uuid=01a2896d-0bd6-8031-6210-26e4b5b7303d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QY0KCcEO3gUP-Qwy2fQpEQ&expected_price_source=share&expected_price_currency=czk&expected_price=1811"
+          "link": "/search/PRG0701DUB10011?t=FR17993505001799395500000810PRGSTNDUB17995980001799610300000145DUBPRG_173bbc1327e3fbd22054b277997afb4f_7237&search_date=15122026&expected_price_uuid=01a27b24-5b23-8030-eaa7-8042d72e21d5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HzPbPbtBVaHEsGhTBgi8ww&expected_price_source=share&expected_price_currency=czk&expected_price=1985"
         },
         {
           "kod": "MAD",
           "mesto": "Madrid",
-          "cena": 2151,
+          "cena": 2150,
           "odlet": "2027-03-23",
           "navrat": "2027-03-27",
           "prestupy": 0,
           "baseline": 2022,
-          "link": "/search/PRG2303MAD27031?t=FR18057822001805793300000185PRGMAD18061278001806138600000180MADPRG_3973925ab01b000ff3b5fbbb4a32141d_7824&search_date=20122026&expected_price_uuid=01a293d2-51c0-8030-ada0-38e1b6907ec0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ks43qh_YyaOnTugmhUIzdQ&expected_price_source=share&expected_price_currency=czk&expected_price=2151"
+          "link": "/search/PRG2303MAD27031?t=FR18057822001805793300000185PRGMAD18061278001806138600000180MADPRG_3973925ab01b000ff3b5fbbb4a32141d_7824&search_date=20122026&expected_price_uuid=01a293d2-51c0-8030-ada0-38e1b6907ec0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ks43qh_YyaOnTugmhUIzdQ&expected_price_source=share&expected_price_currency=czk&expected_price=2150"
         },
         {
           "kod": "EDI",
           "mesto": "Edinburgh",
-          "cena": 2375,
+          "cena": 2422,
           "odlet": "2027-01-01",
-          "navrat": "2027-01-04",
+          "navrat": "2027-01-03",
           "prestupy": 0,
           "baseline": 1999,
-          "link": "/search/PRG0101EDI04011?t=U217987997001798805400000155PRGEDI17990853001799097300000140EDIPRG_802a4d935898567b8662195747fddba9_8605&search_date=18122026&expected_price_uuid=01a2888b-516d-8030-ef18-c77a342b1ff3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5Zv6AwzvYlFJZoz9D2a73w&expected_price_source=share&expected_price_currency=czk&expected_price=2375"
+          "link": "/search/PRG0101EDI03011?t=U217987997001798805400000155PRGEDI17989872001798999500000145EDIPRG_b7072486e7dd415a54882e0b604cc63f_8815&search_date=20122026&expected_price_uuid=01a29361-9f1f-8030-6afe-b84bd8df7d4c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=d7XlYv3gWq8t5g3CRILX7A&expected_price_source=share&expected_price_currency=czk&expected_price=2422"
         },
         {
           "kod": "OPO",
